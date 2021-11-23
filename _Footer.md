@@ -1,1 +1,0 @@
-Do FAQ and About page by Sunday, October 24th.
